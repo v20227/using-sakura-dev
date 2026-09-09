@@ -1,0 +1,34 @@
+{
+  "name": "dsh-codex-workflow",
+  "version": "0.100.1",
+  "description": "A focused ten-skill Codex workflow for product confirmation, planning, implementation, verification, repair, review, delegation, research, and release.",
+  "author": {
+    "name": "DSH Codex Workflow"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "software development",
+    "workflow",
+    "verification",
+    "release"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DSH Codex 工作流",
+    "shortDescription": "把软件想法推进到可验证的发布结果",
+    "longDescription": "从自然语言目标开始，完成产品确认、任务拆解、实现、验证、连续纠错、审查和发布。工作流记录保存在实际项目中，公共包只提供可复用的 Skill 和空白模板。",
+    "developerName": "DSH Codex Workflow",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "把这个软件想法确认清楚并拆成可执行任务",
+      "检查当前结果，验证并连续修复直到可用",
+      "把已完成的功能审查并整理成可发布版本"
+    ]
+  }
+}
