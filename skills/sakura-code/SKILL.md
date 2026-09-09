@@ -5,7 +5,11 @@ description: Implement a confirmed software feature, repair, or refactor within 
 
 # Sakura Code
 
+When maintaining or resuming project records, use [Active Operating Model](../../knowledge/ACTIVE_OPERATING_MODEL.md) for their ownership and continuity rules.
+
 Produce the smallest complete and verifiable code change that satisfies the current outcome.
+
+Before editing non-trivial project work, identify the current work item, its accepted and preserved behavior, prerequisites, and verification method. If you own the project and these are absent or stale, use [Sakura Dev's primary workflow](../sakura-dev/SKILL.md#run-the-primary-workflow) to establish the missing contract and decomposition first. Direct invocation of this Skill does not bypass that preparation. For a bounded support assignment, use its supplied item and return gaps to the parent; for a genuinely independent small change, reuse a compact existing item.
 
 Keep code structure, affected files, commands, tests, implementation stages, and tool details concise by default. Explain or show them when useful or requested, but do not require the user to interpret or operate them. Lead with the visible change, how the user can try it, a blocker they can act on, or the next visible result.
 
@@ -22,7 +26,8 @@ Keep code structure, affected files, commands, tests, implementation stages, and
 - Keep frontend and backend implementations separate. Share request, response, validation, error, and event shapes through the project's contract boundary rather than importing the other side's source or duplicating handwritten types.
 - Do not turn `shared`, `utils`, `common`, `helpers`, managers, factories, or wrappers into default destinations. Require a stable responsibility and evidenced reuse.
 - Create only layers and directories required by the accepted result. Do not generate empty speculative architecture.
-- Replace parallel old/new implementations only when compatibility is accepted and has a removal condition. After the replacement is verified, remove superseded routes, semantics, and unreachable code within the accepted scope.
+- For a new dependency or abstraction, establish what current code cannot reasonably provide. Review complexity added as well as behavior delivered; use `sakura-simplify` when evidenced congestion needs a bounded refactor, not as a mandatory stage for every edit.
+- Retain parallel old/new implementations only when compatibility requires them and has a removal condition. After a replacement is verified, remove superseded routes, semantics, and unreachable code within the accepted scope.
 - Keep inputs, state transitions, failures, permissions, and sensitive data correct at their real boundaries.
 - Add or update focused tests when they provide meaningful feedback for changed behavior.
 
@@ -32,6 +37,7 @@ Keep code structure, affected files, commands, tests, implementation stages, and
 - Inspect the final diff for unrelated formatting, debug residue, generated files, accidental API changes, and secrets.
 - Do not weaken checks, swallow errors, or convert a failure into false success.
 - If code evidence invalidates the expected behavior, return to product definition. If it invalidates the implementation approach, revise the plan. If the cause of a failure is unknown, establish a reproducible failure before further repair.
+- Apply corrections to the same work item, preserving earlier accepted requirements. Update its state and invalidate affected evidence before continuing; route reproduced failures to `sakura-fix` with the existing repair history.
 
 Record changed files, checks, and remaining verification internally. Do not claim the workstream is complete before verification or ask the user to interpret code-level progress.
 

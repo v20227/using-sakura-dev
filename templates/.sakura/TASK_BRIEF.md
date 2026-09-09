@@ -1,69 +1,26 @@
 # Task Brief
 
-INTERNAL CODEX RECORD. Never show, quote, link, or ask the user to fill this file by default. Codex generates it before starting a native subagent or separate Codex task. Convert the completed fields into a cohesive opening prompt; do not send this form to the user.
+Codex writes the native opening prompt. Use this template only when a separate durable assignment is useful; store one brief per assignment, for example under `.sakura/tasks/`. Do not overwrite one shared brief while multiple children are using it.
 
-Context type: SUBAGENT | NEW_TASK
-Context ID:
-Parent project / workstream:
-Parent task:
-Handoff / integration owner:
-Handoff artifact type:
-Handoff artifact location:
-Handoff source baseline:
-Handoff integrity reference:
-Handoff status: PENDING | ACKNOWLEDGED
-Cleanup owner: PARENT
-Cleanup trigger: HANDOFF_ACKNOWLEDGED
-Cleanup action: CLOSE_SUBAGENT_THREAD | ARCHIVE_TASK
-Cleanup result: PENDING | SUCCEEDED | UNAVAILABLE | FAILED
-Reason for clean or supporting context:
-Work split from parent:
-Project / repository:
-Starting baseline:
-Worktree / environment:
-Wait / integration behavior:
-Close condition:
-Target lifecycle state: CLOSED | ARCHIVED
+## Opening prompt
 
-## Generated prompt contract
+Write cohesive prose beginning with `You are the [specialist] for this responsibility.`
 
-Professional role: You are the [task-specific specialist] for this responsibility.
+Include the relevant expertise, one responsibility and deliverable, parent and integration owner, verified project path and source baseline, accepted outcome, minimum relevant evidence, allowed read and write scope, exclusions and authority limits, required checks, concise return package, and exact stop condition.
 
-Relevant expertise and focus:
+Explain the split from the parent and whether the parent waits. For subsequent or diagnosis work, include the accepted previous result and failed approaches needed to continue.
 
-Exact responsibility:
+## Assignment facts
 
-Single deliverable:
+- Parent task:
+- Responsibility and result:
+- Project / source baseline:
+- Allowed scope and exclusions:
+- Accepted decisions and relevant evidence:
+- Verification:
+- Return artifact or summary:
+- Stop condition:
 
-Concrete problem or intended outcome:
+Omit fields already clear in the opening prompt. A brief records assignment input; mutable context status, handoff acknowledgment, and cleanup belong only in STATE.md.
 
-Accepted user-visible outcome and decisions to preserve:
-
-Minimum verified context and current source state:
-
-Allowed read scope:
-
-Exclusive write scope: NONE
-
-Exclusions and authority limits:
-
-Required evidence and checks:
-
-Expected concise return:
-
-Exact stop condition:
-
-## Prompt checks
-
-- The role explains a useful specialist perspective and does not add empty prestige.
-- The prompt is self-contained and does not assume access to another conversation.
-- The prompt does not consist of `continue`, `fix this`, `review this`, a title, issue number, or file path.
-- The prompt references durable artifacts and minimum facts instead of copying the full parent conversation.
-- A subagent prompt states the work split, wait behavior, and returned summary or artifact.
-- A new-task prompt states one deliverable, exact project and baseline, accepted outcome, and handoff or integration owner.
-- Before dispatch, all required project, baseline, environment, instruction, and handoff fields contain verified values rather than unresolved placeholders.
-- Before cleanup, the parent can retrieve the result from the recorded handoff artifact and has marked handoff `ACKNOWLEDGED`.
-- Handoff acknowledgment immediately triggers `CLOSE_SUBAGENT_THREAD` or `ARCHIVE_TASK`; final integration and project acceptance do not delay it.
-- The cleanup action and its actual result are recorded. An archived task may remain recoverable and is not described as permanently deleted.
-- Cleanup cannot discard unique unintegrated work or expand authority to delete project or external resources.
-- The supplied context grants no authority beyond the explicit scope.
+Send the assignment once. When the child returns, the parent preserves the result, acknowledges handoff, and immediately uses native close or archive. Follow-on work receives a fresh context.

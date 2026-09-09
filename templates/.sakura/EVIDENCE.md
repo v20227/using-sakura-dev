@@ -1,59 +1,19 @@
 # Evidence
 
-AI records only checks that actually occurred. PASS cannot be inferred from source inspection when execution is available.
+Record only executed checks and observed behavior. A result belongs to the tested source or artifact and its environment.
 
-INTERNAL CODEX RECORD. Never show, quote, link, or ask the user to fill this file by default. Never ask the user to choose an ID, status, mode, role, stage, evidence value, task boundary, or verification method. Summarize what works and what remains uncertain in ordinary language; reveal technical evidence only when requested or required for a user action.
+## Check
 
-## Evidence record
+- Evidence ID and acceptance reference:
+- Tested source / artifact and relevant environment:
+- Command, tool, or user path:
+- Expected result:
+- Observed result: PASS | FAIL | NOT_RUN
+- Relevant output or artifact location:
+- Limitations, skips, or unavailable checks:
+- Validity: CURRENT | INVALIDATED | SUPERSEDED
+- Invalidating change and replacement evidence, if any:
 
-Evidence ID:
-Project:
-Milestone ID:
-Workstream ID:
-Workstream type:
-Acceptance IDs:
-Implementation commit / state:
-Environment:
-Validity: CURRENT
+Add one concise record per distinct check. Use separate observations when they prove different outcomes. Keep large logs and screenshots in linked project-local artifacts. Preserve useful failed and superseded evidence without repeatedly loading it into the main conversation.
 
-### Executed check
-
-- Command, tool, or user action:
-- Expected:
-- Actual:
-- Result: PASS | FAIL | NOT_RUN
-- Relevant output or artifact:
-
-### Runtime observation
-
-- What was opened or executed:
-- User path exercised:
-- Important failure path exercised:
-- Observed behavior:
-
-### Semantic check
-
-- Affected scope searched:
-- Deprecated terms found:
-- Conflicts resolved:
-- Deferred cleanup:
-
-### Failure diagnosis
-
-- Failed Acceptance:
-- Reproduction:
-- Root-cause hypothesis:
-- Evidence supporting or rejecting hypothesis:
-- Repair attempt:
-- Revalidation method:
-
-### Invalidation
-
-- Status: CURRENT | INVALIDATED | SUPERSEDED
-- Invalidated by:
-- Affected Acceptance:
-- Replacement Evidence ID:
-
----
-
-Duplicate the Evidence record for each distinct check. Preserve failed, invalidated, and superseded records.
+Acceptance decisions and repair hypotheses belong in CURRENT_WORKSTREAM.md. This file records the observations that support or reject them.

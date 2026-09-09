@@ -1,83 +1,45 @@
-# Project Constitution
+# Project
 
-Codex generates and maintains this file from the user's natural-language decisions. The user may inspect the entire file and may edit or maintain product identity, intent, requirements, stable product decisions, the glossary, and product-level non-goals. Codex operates the technical baseline and commands by default. The user is not required to fill any section manually. Reconcile user edits with current project evidence.
+Codex maintains this record from user decisions and repository evidence. The user may inspect, edit, or maintain it; no section requires the user to write it.
 
-CODEX-OWNED DEFAULT RECORD. Do not ask the user to fill this file as a prerequisite. Show or link it when useful or requested, and accept edits within the user-maintainable product sections. Never require the user to choose an ID, status, mode, role, stage, evidence value, task boundary, or verification method. Convert a pending user decision into a concrete product proposal or short plain-language choices describing the visible impact.
+## Product
 
-## Identity
+- Name:
+- Repository:
+- Intended user and problem:
+- Accepted product outcome:
+- Product-level non-goals:
 
-Project name:
-Repository / directory:
-Primary user:
-Project status: DISCOVERY
-Current constitution version: 0.1
+## Accepted decisions
 
-## User intent
+| Decision | Current rule | User decision or accepted requirement | Supersedes |
+|---|---|---|---|
+|  |  |  |  |
 
-What the user said in their own words:
+Keep material decision history. Mark replaced decisions as superseded.
 
-## Product translation
+## Canonical terms
 
-Problem:
-Core user:
-Core value:
+| Term | Meaning | Allowed aliases | Deprecated terms |
+|---|---|---|---|
+|  |  |  |  |
 
-```text
-User does:
-System does:
-User gets:
-```
-
-## Stable product decisions
-
-Only explicit user decisions belong here.
-
-| ID | Current rule | Authority | Effective version | Status |
-|---|---|---|---|---|
-| R-001 |  | USER |  | ACTIVE |
-
-## Canonical Glossary
-
-| Canonical term | Meaning | Allowed aliases | Deprecated terms | Effective version |
-|---|---|---|---|---|
-|  |  |  |  |  |
+Add terms only when they help prevent an actual ambiguity.
 
 ## Technical baseline
 
-AI determines this from repository inspection.
-
-- Project type:
-- Primary language / framework:
-- Application entrypoint:
-- Package manager:
-- Data storage:
+- Project type and stack:
 - Supported user environment:
-- Existing architecture constraints:
-- Version policy: FIXED_WIDTH_DECIMAL unless explicitly overridden
-- Display-version baseline: `0.100.00`
-- Machine-version mapping requirement:
-- Architecture map: `.sakura/ARCHITECTURE.md` or established equivalent
-- Frontend root / not applicable reason:
-- Backend root / not applicable reason:
-- Contracts root / not applicable reason:
-- Database root / not applicable reason:
-- Integration and end-to-end test root:
+- Data storage:
+- Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
+- Version policy and current version: [RELEASE.md](RELEASE.md)
 
 ## Commands
 
 - Install:
 - Run development version:
+- Verify:
 - Build:
-- Test:
 - Verify release artifact:
 
-## Project-level non-goals
-
--
-
-## Rule change history
-
-| Change ID | Old rule | New rule | Decided by | Reason | Impact | Effective version |
-|---|---|---|---|---|---|---|
-
-Never overwrite material rule history. Mark replaced rules `SUPERSEDED`.
+Current scope and acceptance belong in CURRENT_WORKSTREAM.md. Queue status belongs in ROADMAP.md. Omit unused fields.

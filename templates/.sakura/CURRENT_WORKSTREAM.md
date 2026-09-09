@@ -1,113 +1,68 @@
-# Current Product Brief and Workstream
+# Current Workstream
 
-Codex generates and maintains this working PRD, acceptance contract, and short development plan from user intent and Roadmap state. The user may inspect the entire file and may edit or maintain user intent, product translation, scope, out of scope, acceptance criteria, and the short development plan. Codex operates identifiers, status, branches, context ownership, evidence execution, repair, recovery, and completion state. The user is not required to create any section. Reconcile user edits with current project evidence.
+Codex maintains the required outcome, acceptance, and executable work before implementation. The user may inspect, edit, or maintain them without having to write or approve these records. Reuse established equivalent records and omit fields that do not apply.
 
-CODEX-OWNED DEFAULT RECORD. Do not ask the user to fill this file as a prerequisite. Show or link it when useful or requested, and accept edits within the user-maintainable product and plan sections. Never require the user to choose an ID, status, mode, role, stage, evidence value, task boundary, or verification method. Convert its content into a concrete product proposal centered on the visible impact.
+- Workstream ID and name:
+- Roadmap item: [ROADMAP.md](ROADMAP.md)
+- Delivery target:
 
-Workstream ID:
-Workstream name:
-Workstream type: FEATURE | REFACTOR | MIGRATION | RELEASE | AUDIT | DIAGNOSIS | INTEGRATION
-Roadmap item:
-Status: DISCUSS
-Delivery target: TESTED
-Target version:
-Working branch / worktree:
-Context role: PROJECT | WORKSTREAM | SUPPORT
-Parent task:
-Single owner:
+## Intended result
 
-## User intent source
-
-What the user said:
-
-## AI product translation
-
-User:
-Problem:
-
-```text
-User does:
-System does:
-User gets:
-```
-
-Recommended implementation direction:
-Plain-language reason:
+- What the user asked for:
+- What the user will do:
+- What the system will do:
+- What the user will receive:
+- Earlier accepted behavior this work must preserve:
 
 ## Scope
 
--
-
-## Out of scope
-
--
+- Included:
+- Outside the current result:
+- Material unresolved product decision, if any:
 
 ## Acceptance
 
-Maximum three criteria.
+Use the smallest complete set of observable conditions. Usually a few are enough; add conditions when necessary to verify the result and relevant failure paths.
 
-| ID | Observable criterion | Verification method | Status | Evidence ID |
+| ID | Observable condition | Verification method | Result | Evidence reference |
 |---|---|---|---|---|
-| AC-01 |  |  | NOT_RUN |  |
-| AC-02 |  |  | NOT_RUN |  |
-| AC-03 |  |  | NOT_RUN |  |
+|  |  |  | NOT_RUN |  |
 
-Remove unused rows. Do not invent work to fill three criteria.
+Remove unused rows. Do not merge unrelated checks or omit necessary behavior to meet a numerical limit.
 
-## Semantic check
+## Implementation plan
 
-- Canonical terms used:
-- Deprecated terms found in affected scope:
-- Compatibility adapters required:
-- Deferred semantic cleanup:
+Record only the steps needed to implement and verify the accepted outcome. A clear small change may need one step.
 
-## Architecture impact
+- Owning modules and affected boundaries:
+- Relevant frontend, contract, backend, data, or integration changes:
+- Existing implementation replaced, compatibility need, and removal condition:
 
-- Owning module:
-- Affected entrypoint:
-- Frontend change / not applicable reason:
-- Contract change / not applicable reason:
-- Backend change / not applicable reason:
-- Database or migration change / not applicable reason:
-- Integration and end-to-end change:
-- Infrastructure change / not applicable reason:
-- Existing implementation replaced:
-- Compatibility requirement and removal condition:
-- Congestion risk and control:
+| Item ID | Concrete result and owning area | Prerequisites | Acceptance / check reference | State |
+|---|---|---|---|---|
+|  |  |  |  | PENDING |
 
-## Short execution plan
+- Selected dependency-ready item:
+- Exact next action: maintain in STATE.md.
 
-Use 3–7 verifiable steps.
+Use separate items for meaningful dependencies and integrated verification. Update these same items on corrections; keep completed work and prior failures recoverable. Reference acceptance results above rather than duplicating them in item state.
 
-1.
-2.
-3.
+Use ARCHITECTURE.md for existing ownership. Describe only this workstream's changes here, and update the stable map after verification. Omit inapplicable fields.
 
-## Repair ledger
+## Repair history
 
-| Failure ID | Acceptance | Root-cause hypothesis | Attempt | Result | Evidence ID |
-|---|---|---|---:|---|---|
+| Problem | Reproduction or evidence | Approach and new evidence | Outcome | Next different check |
+|---|---|---|---|---|
+|  |  |  |  |  |
 
-One unsuccessful attempt requires new evidence before repeating a repair direction. Two unsuccessful attempts require a clean diagnosis context.
+A fresh supporting context retains this problem's failed approaches and evidence. One unsuccessful repair requires new evidence before repeating the direction; two unsuccessful repairs require a fresh diagnosis. Record any recovery decision and its effect on the accepted outcome here.
 
-## Recovery decision
+## Completion
 
-Required after a diagnosed repair path still fails.
-
-- Decision: NONE | REDUCE_SCOPE | SWITCH_PATH | DEFER | BLOCK | CHANGE_MILESTONE
-- Reason:
-- Last stable state:
-- Roadmap impact:
-
-## Completion candidate
-
-- Workstream result:
-- Completed at:
-- Commit / snapshot:
-- Run / review method:
-- Evidence IDs:
+- Result and verification references:
+- Recoverable source or artifact:
 - Known limitations:
-- Superseded implementation removed or justified:
-- Architecture review result:
-- Project-task acceptance: PENDING
-- Next Roadmap workstream:
+- Parent acceptance decision and date:
+- Next work: [ROADMAP.md](ROADMAP.md)
+
+Supporting-context handoff and cleanup belong only in STATE.md. Versions and release artifacts belong only in RELEASE.md.

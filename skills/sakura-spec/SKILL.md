@@ -1,13 +1,15 @@
 ---
 name: sakura-spec
-description: Convert the user's natural-language software goal, feature request, complaint, screenshot, or defect report into a maintained working PRD, bounded user-visible outcome, and executable acceptance criteria. Use throughout Sakura development so Codex owns this translation by default while accepting user edits.
+description: Define or revise a software outcome, working PRD, and acceptance criteria from natural language. Use for a new or changed product goal, unclear behavior, or a material requirement decision; clear small changes reuse existing requirements without a new specification phase.
 ---
 
 # Sakura Spec
 
+When maintaining or resuming project records, use [Active Operating Model](../../knowledge/ACTIVE_OPERATING_MODEL.md) for their ownership and continuity rules.
+
 Own the working product specification. Translate the user's natural-language intent into enough product clarity for development without requiring the user to write, complete, or maintain a PRD.
 
-Generate and maintain the PRD, feature contract, acceptance criteria, and terminology checks by default. The user may inspect, edit, or maintain the PRD, requirements, and acceptance criteria; incorporate those changes without making document work a prerequisite. Codex continues to operate terminology and consistency checks. These artifacts and the process behind them may be shown or explained when useful. Keep ordinary confirmation centered on the proposed product effect, requirement tradeoffs, and necessary authorization.
+Codex generates and maintains the PRD, feature contract, acceptance criteria, and terminology checks. Reuse current records and update only the decisions or behavior that changed; do not recreate a specification for routine implementation. The user may inspect, edit, or maintain these records without making document work a prerequisite. Show the process when useful, and keep confirmation centered on product effects, material tradeoffs, and necessary authorization.
 
 ## Understand the outcome
 
@@ -22,8 +24,10 @@ Generate and maintain the PRD, feature contract, acceptance criteria, and termin
 
 - Define one coherent user-visible outcome.
 - State what is included and explicitly outside the current feature.
-- Use a small set of observable acceptance criteria, normally no more than three for one feature.
+- Use the smallest complete set of observable acceptance criteria. Let the result and relevant failure paths determine how many are needed.
 - Attach an executable verification method to each acceptance criterion.
+- Carry earlier accepted behavior into subsequent corrections and additions. Mark a condition superseded only when the user changes it; an implementation shortcut or optimization does not change the requirement. Update affected work items and checks before implementing a material revision.
+- When a requested effect depends on a reference product or platform, capture its observable behavior and required lifecycle in acceptance. A similar interface or compatible plugin entrypoint does not establish matching runtime behavior.
 - Cover important failure, empty, permission, offline, data, privacy, and compatibility behavior only when applicable.
 - Do not disguise an unverified technical solution as a product requirement.
 
@@ -34,4 +38,4 @@ Generate and maintain the PRD, feature contract, acceptance criteria, and termin
 - Do not treat historical or superseded documents as current requirements.
 - Record a material change to an accepted product rule instead of silently rewriting its history.
 
-Finish when the outcome, boundary, acceptance, and material open decisions are clear enough for Codex to plan or implement. For a new or materially ambiguous direction, first present a concrete product proposal in the user's language: what the user will be able to do, what they will see or receive, the recommended default behavior, and any boundary that changes the experience. Ask one concise confirmation such as “按这个效果做，可以吗？”. The user may also review or edit the generated PRD, but document approval is not a required gate when the product direction is already clear. Proceed directly on a clear small request.
+Finish when the outcome, boundary, acceptance, and material open decisions are clear enough for Codex to plan or implement. For a materially ambiguous direction, present a concrete product proposal in the user's language: what they will be able to do, the recommended behavior, and the actual choice that changes the experience. Resolve that choice with one concise question. A new project alone is not a reason to ask again when its intended result and authorization are already clear. The user may review or edit the generated PRD, but document approval is not a required gate.

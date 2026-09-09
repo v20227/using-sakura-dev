@@ -27,6 +27,8 @@ Treat the value as a string, never as a floating-point number.
 
 Maintain a logical increment ledger instead of recounting raw commit hashes on every run:
 
+Keep this ledger and the current version in `.sakura/RELEASE.md` or the project's existing version record. Other project records reference it. Historical release artifacts retain the version they were actually built with.
+
 - Give each counted change one stable event ID and record its display version, trigger, and commit when available.
 - When a completed Bug fix increments before it is committed, mark the event pending commit association. Attach the later commit to that event without incrementing again.
 - When Codex creates a commit, update the version record before committing and include the version change in the same commit as the work that triggered it.
@@ -180,7 +182,7 @@ accepted user outcome
 -> removal of superseded paths
 ```
 
-A feature is not complete merely because its frontend or backend works alone. The current workstream records which layers are applicable and why omitted layers are unnecessary.
+A feature is not complete merely because its frontend or backend works alone. The current workstream records applicable layers and explains omissions only when they affect the accepted result.
 
 ## Congestion and architecture gates
 

@@ -1,119 +1,40 @@
-# Delivery State
+# Resume State
 
-AI updates this file after every material state transition.
+Keep this file short enough for a new main task to identify where to continue. Codex maintains it; the user may inspect it without managing its fields.
 
-INTERNAL CODEX RECORD. Never show, quote, link, or ask the user to fill this file by default. Never ask the user to choose an ID, status, mode, role, stage, evidence value, task boundary, or verification method. Translate state into a visible result, meaningful blocker, or user decision.
+## Resume pointers
 
-Project:
-Project status: DISCOVERY
-Work mode: GUIDED
-Current milestone:
-Milestone status: PLANNING
-Current workstream:
-Workstream type: FEATURE | REFACTOR | MIGRATION | RELEASE | AUDIT | DIAGNOSIS | INTEGRATION
-Workstream status: DISCUSS
-
-## Authority state
-
-- Project constitution version:
-- Canonical Glossary effective version:
-- Current milestone contract version:
-- Current workstream contract version:
-- Pending user product decision: NONE
-
-## Environment state
-
-- Stable branch:
-- Working branch / worktree:
-- Current development commit:
-- Last verified stable commit:
-- Development run method:
-- Target user environment:
-
-## Current position
-
-- Now:
-- Next:
-- Blocked by: NONE
-- Active failure: NONE
-- Repair attempt: 0
-- Diagnosis completed: NO
-- Recovery decision: NONE
-
-## Context ownership
-
-- Context role: PROJECT | WORKSTREAM | SUPPORT
-- Parent task:
-- Single owner:
-- Project task:
-- Current workstream task:
-- Active supporting subagents:
-- Separate diagnosis task: NONE
-- Handoff artifact:
-- Handoff status: PENDING | ACKNOWLEDGED
-- Context cleanup owner: PARENT
-- Context cleanup trigger: HANDOFF_ACKNOWLEDGED
-- Context cleanup action: CLOSE_SUBAGENT_THREAD | ARCHIVE_TASK
-- Context cleanup result: PENDING | SUCCEEDED | UNAVAILABLE | FAILED
-- Context close condition:
-
-### Context ledger
-
-| ID | Role | Objective | Write scope | Context status | Handoff status | Handoff artifact | Cleanup action / result |
-|---|---|---|---|---|---|---|---|
-|  |  |  | NONE | ACTIVE | PENDING |  |  |
-
-Context status: `ACTIVE | RETURNED | CLOSED | ARCHIVED`. A returned context may reach `CLOSED` or `ARCHIVED` only after handoff is `ACKNOWLEDGED`. Final integration is tracked by the workstream rather than the supporting-context lifecycle.
-
-### Resume reconciliation
-
-Before new work:
-
-- For `RETURNED` plus handoff `PENDING`, retrieve and record a recoverable handoff, then acknowledge it.
-- For handoff `ACKNOWLEDGED` plus cleanup `PENDING` or `FAILED`, retry the recorded native cleanup action.
-- For cleanup `UNAVAILABLE`, stop reusing that context and continue from the parent record.
-
-### Delegation checkpoints
-
-| Phase | Checked at | Delegated context ID | No-delegation reason | Status |
-|---|---|---|---|---|
-| WORKSTREAM_START |  |  |  | PENDING |
-| BEFORE_IMPLEMENTATION |  |  |  | PENDING |
-| AFTER_FIRST_FAILED_REPAIR |  |  |  | NOT_APPLICABLE |
-| BEFORE_COMPLETION |  |  |  | PENDING |
-
-## Acceptance progress
-
-- PASS:
-- FAIL:
-- NOT_RUN:
-- Current Evidence IDs:
-- Invalidated Evidence IDs:
-
-## Roadmap continuation
-
-- Current workstream priority:
-- Dependency-ready next workstream:
-- May continue automatically: NO
-- Reason if paused:
-
-## Release state
-
-- Version baseline: `0.100.00`
-- Display version: `0.100.00`
-- Machine version: `0.100.0`
-- Build / cache identifier:
-- Last counted event ID:
-- Last counted commit:
-- Pending completed Bug-fix event awaiting commit association: NONE
-- Increment trigger: BASELINE | COMMIT | COMPLETED_BUG_FIX
-- Triggering commit or non-Git change:
-- Last clean released version:
-- Current Release Candidate: NONE
-
-## Session handoff
-
-- Completed:
-- Remaining:
+- Project: [PROJECT.md](PROJECT.md)
+- Milestone and queue: [ROADMAP.md](ROADMAP.md)
+- Current workstream: [CURRENT_WORKSTREAM.md](CURRENT_WORKSTREAM.md)
+- Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
+- Verification evidence: [EVIDENCE.md](EVIDENCE.md)
+- Version and release state: [RELEASE.md](RELEASE.md)
+- Working directory / worktree and source baseline:
 - Exact next action:
-- Files and commands to inspect first:
+- Blocker requiring action, if any:
+
+Link the authoritative records. Do not repeat their versions, acceptance results, queue status, or repair counters.
+
+## Supporting-context ledger
+
+The parent maintains this single record of assignment identity, recoverable handoff, and cleanup.
+
+| Context ID / native location | Objective and scope | Source / workspace | Status | Handoff | Result / evidence location | Cleanup action / actual result |
+|---|---|---|---|---|---|---|
+|  |  |  | ACTIVE | PENDING |  |  |
+
+- Context status: ACTIVE, RETURNED, CLOSED, or ARCHIVED.
+- Handoff: PENDING or ACKNOWLEDGED.
+- Cleanup result: PENDING, SUCCEEDED, UNAVAILABLE, or FAILED.
+- The parent owns cleanup. Acknowledged recoverable handoff triggers immediate native close or archive; final integration does not delay it.
+- For unique changes, the linked handoff records source baseline, artifact location, and commit, checksum, or equivalent integrity reference.
+- Record actual tool outcomes. Do not mark a context closed or archived when that action was unavailable or failed.
+
+## Resume reconciliation
+
+Before editing, read the current work item's scope, preserved requirements, dependencies, repair history, and evidence. Reconcile stale completion labels against the actual source and update the exact next action. A new message, resumed context, or compaction does not reset the accepted milestone.
+
+Check the ledger against native status before dispatching work. Wait for active assignments without resending them. Receive returned results, make their handoff recoverable, and perform available cleanup. Retry previously failed cleanup when relevant; unavailable cleanup does not prevent the parent continuing from its accepted result.
+
+Each supporting conversation receives one assignment. Subsequent work uses a fresh context. Keep old completed rows in project history when they are no longer needed for immediate recovery.
