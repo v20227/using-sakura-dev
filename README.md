@@ -1,6 +1,6 @@
 # Sakura Dev
 
-当前用户显示版本：`0.100.10`
+当前用户显示版本：`0.100.11`
 
 告诉 Codex 你想做什么软件或产品，或者哪里用起来不对。
 
@@ -96,7 +96,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它不替代 C
       "source": {
         "source": "url",
         "url": "https://github.com/v20227/using-sakura-dev.git",
-        "ref": "v0.100.10"
+        "ref": "v0.100.11"
       }
     }
   ]
@@ -104,6 +104,8 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它不替代 C
 ```
 
 然后在插件管理中导入这个 marketplace。个人环境可以使用自己的 GitHub marketplace；团队环境需要由工作空间管理员导入并配置安装策略。导入后，在 ChatGPT 桌面应用或 Codex CLI 的插件目录中安装 `Sakura Dev`。
+
+可以直接复制 [examples/marketplace.json](examples/marketplace.json) 到自己 marketplace 仓库的 `.agents/plugins/marketplace.json`；完整说明见 [marketplace 示例](docs/MARKETPLACE_EXAMPLE.md)。
 
 ### 安装后开始使用
 

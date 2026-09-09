@@ -2,7 +2,7 @@
 
 ## 报告范围
 
-- 报告版本：`0.100.10`
+- 报告版本：`0.100.11`
 - 公开仓库：[v20227/using-sakura-dev](https://github.com/v20227/using-sakura-dev)
 - 发布形态：Codex 插件根目录
 
@@ -51,7 +51,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 
 ### 2.5 开源维护入口补齐
 
-当前公开仓库增加了更新记录、安全问题报告、兼容性说明、公开冒烟验证、可重复的公开发布脚本、Issue 模板、行为准则和 CODEOWNERS。Pull Request 仍由 `@v20227` 人工审查，不设置自动批准或自动合并。
+当前公开仓库增加了更新记录、安全问题报告、兼容性说明、公开冒烟验证、可重复的公开发布脚本、可直接复制的 marketplace 示例、Issue 模板、行为准则和 CODEOWNERS。Pull Request 仍由 `@v20227` 人工审查，不设置自动批准或自动合并。
 
 ## 3. 当前目录职责
 
@@ -64,6 +64,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 | `README.md` | 面向使用者的简介、优势和安装说明 |
 | `docs/DEVELOPMENT_REPORT.md` | 当前公开版本的开发结果和验证报告 |
 | `docs/COMPATIBILITY.md` | 支持环境、限制和验证状态 |
+| `docs/MARKETPLACE_EXAMPLE.md` | 可直接复制的 marketplace 安装说明 |
 | `docs/PUBLIC_VERIFICATION.md` | 不含私有评测内容的公开冒烟验证 |
 | `docs/RELEASE_PROCESS.md` | 脱敏发布、版本、Tag 和 Release 流程 |
 | `CONTRIBUTING.md` | 贡献范围、分支流程和脱敏要求 |
@@ -74,6 +75,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 | `.github/CODEOWNERS` | 将公开文件审查指定给维护者 |
 | `.github/ISSUE_TEMPLATE/` | Bug 和功能请求模板 |
 | `scripts/` | 公开发布构建和验证脚本 |
+| `examples/marketplace.json` | 指向当前稳定 Tag 的 marketplace 条目 |
 | `LICENSE` | Apache License 2.0 |
 
 ## 4. 验证结果

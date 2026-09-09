@@ -35,8 +35,10 @@ const required = [
   "SECURITY.md",
   "docs/COMPATIBILITY.md",
   "docs/DEVELOPMENT_REPORT.md",
+  "docs/MARKETPLACE_EXAMPLE.md",
   "docs/PUBLIC_VERIFICATION.md",
   "docs/RELEASE_PROCESS.md",
+  "examples/marketplace.json",
   "knowledge/ACTIVE_OPERATING_MODEL.md",
   "knowledge/PROJECT_ARCHITECTURE_AND_VERSIONING.md",
   "scripts/build-public-release.sh",
@@ -61,6 +63,7 @@ const displayVersion = manifest.version.split("+")[0];
 const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
 const report = fs.readFileSync(path.join(root, "docs/DEVELOPMENT_REPORT.md"), "utf8");
 const changelog = fs.readFileSync(path.join(root, "CHANGELOG.md"), "utf8");
+const marketplace = JSON.parse(fs.readFileSync(path.join(root, "examples/marketplace.json"), "utf8"));
 if (!readme.includes(`当前用户显示版本：\`${displayVersion}\``)) {
   errors.push("README display version does not match manifest");
 }
@@ -69,6 +72,12 @@ if (!report.includes(`报告版本：\`${displayVersion}\``)) {
 }
 if (!changelog.includes(`## [${displayVersion}]`)) {
   errors.push("CHANGELOG does not contain the current display version");
+}
+const marketplaceSource = marketplace.plugins?.[0]?.source;
+if (!marketplaceSource || marketplaceSource.source !== "url"
+    || marketplaceSource.url !== "https://github.com/v20227/using-sakura-dev.git"
+    || marketplaceSource.ref !== `v${displayVersion}`) {
+  errors.push("marketplace example does not point to the current public release tag");
 }
 
 const skillRoot = path.join(root, "skills");

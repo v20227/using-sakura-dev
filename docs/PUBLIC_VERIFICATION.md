@@ -20,6 +20,8 @@ sh scripts/verify-public-release.sh .
 2. 开启一个新的对话或 Codex CLI 会话；
 3. 确认插件目录能识别 `Sakura Dev` 和 `sakura-dev`。
 
+如果通过自己的 marketplace 安装，确认条目的 GitHub URL 指向 `v20227/using-sakura-dev`，并固定到当前 Release Tag；可对照 [examples/marketplace.json](../examples/marketplace.json)。
+
 ## 3. 公开冒烟场景
 
 以下输入用于检查工作流是否保持公开说明中的行为。记录结果时只保留脱敏后的摘要。

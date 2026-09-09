@@ -18,7 +18,7 @@
 sh scripts/build-public-release.sh /path/to/private/sakura-dev /tmp/using-sakura-dev-release
 ```
 
-脚本只复制公开允许的文件：manifest、公开文档、知识规则、Skill、空白模板、许可证、GitHub 协作文件和发布脚本。它不会复制私有源中的 `evals/`、`archive/`、根目录 `.sakura/` 或其他未列出的文件。
+脚本只复制公开允许的文件：manifest、公开文档、知识规则、Skill、空白模板、许可证、GitHub 协作文件、marketplace 示例和发布脚本。它不会复制私有源中的 `evals/`、`archive/`、根目录 `.sakura/` 或其他未列出的文件。
 
 输出目录必须不存在，避免脚本覆盖已有材料。生成后脚本会自动运行公开发布验证。
 
@@ -37,7 +37,7 @@ sh scripts/build-public-release.sh /path/to/private/sakura-dev /tmp/using-sakura
 
 ## 创建公开版本
 
-1. 更新 manifest、README、开发报告和 CHANGELOG 中的版本。
+1. 更新 manifest、README、开发报告、marketplace 示例和 CHANGELOG 中的版本。
 2. 提交一次包含版本变化的发布 commit。
 3. 推送 `main`，确认公开仓库内容和验证结果一致。
 4. 创建对应的 Tag 和 GitHub Release，并在 Release 说明中概述变化和限制。

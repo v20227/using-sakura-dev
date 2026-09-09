@@ -1,0 +1,13 @@
+{
+  "name": "using-sakura-dev-example-marketplace",
+  "plugins": [
+    {
+      "name": "sakura-dev",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/v20227/using-sakura-dev.git",
+        "ref": "v0.100.11"
+      }
+    }
+  ]
+}

@@ -11,7 +11,7 @@
 
 ## 版本策略
 
-公开版本使用固定宽度显示版本，例如 `0.100.10`，机器 manifest 使用兼容的语义版本形式，例如 `0.100.10+codex.20260909222237`。稳定使用时优先固定到 GitHub Release 对应的 Tag，而不是长期跟随 `main`。
+公开版本使用固定宽度显示版本，例如 `0.100.11`，机器 manifest 使用兼容的语义版本形式，例如 `0.100.11+codex.20260909222955`。稳定使用时优先固定到 GitHub Release 对应的 Tag，而不是长期跟随 `main`。
 
 普通 PR 不要求贡献者修改版本号。维护者在正式公开发布或已确认的 Bug 修复合并时统一递增版本，并同步更新 `CHANGELOG.md`、README 和开发报告。
 
@@ -24,4 +24,4 @@
 
 ## 验证入口
 
-公开发布前运行 [公开验证清单](PUBLIC_VERIFICATION.md)。发布脚本和允许发布的文件边界见 [发布流程](RELEASE_PROCESS.md)。
+公开发布前运行 [公开验证清单](PUBLIC_VERIFICATION.md)。发布脚本和允许发布的文件边界见 [发布流程](RELEASE_PROCESS.md)。marketplace 条目示例见 [MARKETPLACE_EXAMPLE.md](MARKETPLACE_EXAMPLE.md)。

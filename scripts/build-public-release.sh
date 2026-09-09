@@ -50,8 +50,10 @@ copy_file README.md
 copy_file SECURITY.md
 copy_file docs/COMPATIBILITY.md
 copy_file docs/DEVELOPMENT_REPORT.md
+copy_file docs/MARKETPLACE_EXAMPLE.md
 copy_file docs/PUBLIC_VERIFICATION.md
 copy_file docs/RELEASE_PROCESS.md
+copy_file examples/marketplace.json
 copy_file knowledge/ACTIVE_OPERATING_MODEL.md
 copy_file knowledge/PROJECT_ARCHITECTURE_AND_VERSIONING.md
 copy_file scripts/build-public-release.sh
