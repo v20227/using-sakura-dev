@@ -1,11 +1,11 @@
-# DSH Codex 工作流
+# Codex 工作流
 
 面向 Codex 的 10 个 Skill 开发工作流。它把自然语言目标推进成可确认、可执行、可验证、可发布的结果。
 
-公开版本：`0.100.04`
-插件标识：`dsh-codex-workflow`
+公开版本：`0.100.05`
+插件标识：`codex-workflow`
 GitHub 账号：[@v20227](https://github.com/v20227)
-开源仓库：[v20227/dsh-codex-workflow](https://github.com/v20227/dsh-codex-workflow)
+开源仓库：[v20227/codex-workflow](https://github.com/v20227/codex-workflow)
 
 ## 适用范围
 
@@ -116,17 +116,17 @@ GitHub 账号：[@v20227](https://github.com/v20227)
 
 ### 安装
 
-这是一个独立的 Codex 插件源，根目录包含 `.codex-plugin/plugin.json` 和 `skills/`。把它接入 Codex 插件市场后，在 Codex 的 **Plugins Directory** 中安装 `dsh-codex-workflow`。工作区从 GitHub 导入时，市场清单可以用 `source: "url"` 指向本仓库根目录：
+这是一个独立的 Codex 插件源，根目录包含 `.codex-plugin/plugin.json` 和 `skills/`。把它接入 Codex 插件市场后，在 Codex 的 **Plugins Directory** 中安装 `codex-workflow`。工作区从 GitHub 导入时，市场清单可以用 `source: "url"` 指向本仓库根目录：
 
 ```json
 {
-  "name": "dsh-codex-workflow",
+  "name": "codex-workflow",
   "plugins": [
     {
-      "name": "dsh-codex-workflow",
+      "name": "codex-workflow",
       "source": {
         "source": "url",
-        "url": "https://github.com/v20227/dsh-codex-workflow.git",
+        "url": "https://github.com/v20227/codex-workflow.git",
         "ref": "main"
       },
       "category": "Productivity"
@@ -137,7 +137,7 @@ GitHub 账号：[@v20227](https://github.com/v20227)
 
 安装或更新后新开一个对话，让新 Skill 生效。
 
-在 Codex CLI 中运行 `codex`，输入 `/plugins`，选择并安装 `dsh-codex-workflow`，然后新开会话。Codex 的插件入口和安装行为以[官方插件说明](https://learn.chatgpt.com/docs/plugins)为准。
+在 Codex CLI 中运行 `codex`，输入 `/plugins`，选择并安装 `codex-workflow`，然后新开会话。Codex 的插件入口和安装行为以[官方插件说明](https://learn.chatgpt.com/docs/plugins)为准。
 
 本仓库的插件根目录就是仓库根目录；`.codex-plugin/plugin.json` 和 `skills/` 必须保持同级。
 
