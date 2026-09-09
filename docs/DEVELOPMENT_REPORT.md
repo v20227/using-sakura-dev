@@ -2,7 +2,7 @@
 
 ## 报告范围
 
-- 报告版本：`0.100.09`
+- 报告版本：`0.100.10`
 - 公开仓库：[v20227/using-sakura-dev](https://github.com/v20227/using-sakura-dev)
 - 发布形态：Codex 插件根目录
 
@@ -49,6 +49,10 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 
 公开包保留插件 manifest、README、知识规则、12 个 Skill、空白项目记录模板、贡献指南、PR 模板和 Apache-2.0 许可证。`evals/`、`archive/` 和项目专属开发记录不进入公开发布树。
 
+### 2.5 开源维护入口补齐
+
+当前公开仓库增加了更新记录、安全问题报告、兼容性说明、公开冒烟验证、可重复的公开发布脚本、Issue 模板、行为准则和 CODEOWNERS。Pull Request 仍由 `@v20227` 人工审查，不设置自动批准或自动合并。
+
 ## 3. 当前目录职责
 
 | 目录或文件 | 职责 |
@@ -59,8 +63,17 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 | `templates/.sakura/` | 可复制到软件项目中的空白记录模板 |
 | `README.md` | 面向使用者的简介、优势和安装说明 |
 | `docs/DEVELOPMENT_REPORT.md` | 当前公开版本的开发结果和验证报告 |
+| `docs/COMPATIBILITY.md` | 支持环境、限制和验证状态 |
+| `docs/PUBLIC_VERIFICATION.md` | 不含私有评测内容的公开冒烟验证 |
+| `docs/RELEASE_PROCESS.md` | 脱敏发布、版本、Tag 和 Release 流程 |
 | `CONTRIBUTING.md` | 贡献范围、分支流程和脱敏要求 |
+| `SECURITY.md` | 安全问题报告入口和处理边界 |
+| `CODE_OF_CONDUCT.md` | 参与项目时的行为准则 |
+| `CHANGELOG.md` | 公开版本更新记录 |
 | `.github/PULL_REQUEST_TEMPLATE.md` | 提交 PR 时的检查清单 |
+| `.github/CODEOWNERS` | 将公开文件审查指定给维护者 |
+| `.github/ISSUE_TEMPLATE/` | Bug 和功能请求模板 |
+| `scripts/` | 公开发布构建和验证脚本 |
 | `LICENSE` | Apache License 2.0 |
 
 ## 4. 验证结果
@@ -69,10 +82,10 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 
 - manifest 可解析为合法 JSON，插件标识为 `sakura-dev`。
 - 12 个 Skill 的目录名与 front matter 名称一致，Skill 描述存在。
-- 实际公开树包含许可证、manifest、README、知识文件、Skill、空白模板和贡献入口。
+- 实际公开树包含许可证、manifest、README、知识文件、Skill、空白模板、贡献入口、维护文档和发布脚本。
 - 实际公开树不包含 `evals/`、`archive/`、根目录 `.sakura/` 或 Git 元数据。
 - 对实际发布树执行了凭据标记、个人路径、邮箱和常见敏感配置扫描，未发现命中。
-- 从公开仓库重新克隆后再次检查版本、Skill 数量、README 章节和发布边界，结果一致。
+- 从公开仓库重新克隆后再次运行公开发布验证脚本，检查版本、Skill 数量、README 章节和发布边界，结果一致。
 
 本项目主要由 Markdown、JSON 和模板组成，当前验证重点是 manifest、目录结构、文档一致性和发布内容检查；尚未把完整插件安装流程作为自动化测试运行。
 
@@ -91,6 +104,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 - 公开仓库本身是插件根目录，不是完整的 marketplace；通过 GitHub 使用时，需要把它加入个人或团队 marketplace，或等待它出现在可用插件目录中。
 - 当前插件不包含 MCP 服务器、运行时代码或外部服务连接，不会自行提供项目执行环境。
 - 项目专属的 PRD、状态、证据、任务交接和发布记录应保留在使用它的软件项目中，不应复制回公共插件仓库。
+- 当前仓库尚未配置自动化 CI，因此公开冒烟验证和发布验证仍需要维护者手动运行；这不改变 PR 必须由维护者人工审查的流程。
 
 ## 7. 后续方向
 

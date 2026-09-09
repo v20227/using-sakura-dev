@@ -25,6 +25,16 @@ Treat the value as a string, never as a floating-point number.
 - Carry `0.100.99` to `0.101.00`. Carry `0.999.99` to `1.000.00`.
 - Record the triggering commit or completed non-Git change with every increment so the sequence is auditable.
 
+### Public Sakura Dev repository override
+
+The public `using-sakura-dev` repository uses release-oriented versioning for collaboration:
+
+- A contributor's PR commits do not each advance the public version.
+- The maintainer advances the final two-digit field once for a formal public release or a completed Bug fix merged into the public repository.
+- A PR may contain multiple commits; its version change, if needed, is made once by the maintainer in the release or merge commit.
+- Every public release has a matching `CHANGELOG.md` entry, Git Tag, and GitHub Release.
+- The bug-fix rule still counts a bug fix and its recording release once rather than twice.
+
 Maintain a logical increment ledger instead of recounting raw commit hashes on every run:
 
 Keep this ledger and the current version in `.sakura/RELEASE.md` or the project's existing version record. Other project records reference it. Historical release artifacts retain the version they were actually built with.

@@ -59,7 +59,7 @@ Use [Sakura Fix](../skills/sakura-fix/SKILL.md) for evidence-led recovery, two-f
 
 ## Architecture, versions, and delivery
 
-Use `PROJECT_ARCHITECTURE_AND_VERSIONING.md` for applicable module boundaries and the accepted fixed-width decimal version policy. Preserve the sequence `0.100.00`, `0.100.01`, and so on, counting a bug fix and its recording commit once. Keep version accounting in the release record.
+Use `PROJECT_ARCHITECTURE_AND_VERSIONING.md` for applicable module boundaries and the accepted fixed-width decimal version policy. Preserve the sequence `0.100.00`, `0.100.01`, and so on. For the public Sakura Dev repository, contributors do not increment versions per PR commit; the maintainer records one increment for each formal public release or completed Bug fix and links it to the release commit, Tag, and changelog entry. Keep version accounting in the release record.
 
 Determine whether an external project is a behavioral reference or an authorized reuse base. When the user requires no inherited third-party license, attribution, or notice obligation, use independent requirements and implementation rather than copying or adapting governed material. Follow the provenance checks in `sakura-research`, `sakura-code`, and `sakura-release`; removing required notices does not make reused material independent.
 

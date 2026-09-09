@@ -1,6 +1,6 @@
 # Sakura Dev
 
-当前用户显示版本：`0.100.09`
+当前用户显示版本：`0.100.10`
 
 告诉 Codex 你想做什么软件或产品，或者哪里用起来不对。
 
@@ -37,7 +37,7 @@ Codex 会按任务直接使用当前可用的文件读取、搜索、文档正�
 
 ## 版本与交付
 
-默认用户版本从 `0.100.00` 开始。每个 Git commit 或完成的 Bug 修复增加一次末位，同一个 Bug 修复及其记录 commit 不重复增加；日常未提交修改和测试重跑不增加版本。Codex 自动维护插件内部所需的机器兼容版本。
+默认用户版本从 `0.100.00` 开始。Sakura Dev 公开仓库采用正式发布版本：普通贡献 PR 不要求修改版本号；维护者在一次正式公开发布或已确认的 Bug 修复合并时只增加一次末位，并用 Git Tag 和 GitHub Release 固定该版本。同一个 Bug 修复及其记录发布不重复增加；日常未提交修改和测试重跑不增加版本。具体规则见 [版本与发布流程](docs/RELEASE_PROCESS.md)。
 
 进度围绕当前已经确认的产品效果；必要的底层工作会说明它支持哪个结果。完成时，Codex 会提供实际打开入口、一条最短体验路径和应当看到的结果，并说明当前是开发副本还是已更新的使用版本。
 
@@ -96,7 +96,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它不替代 C
       "source": {
         "source": "url",
         "url": "https://github.com/v20227/using-sakura-dev.git",
-        "ref": "main"
+        "ref": "v0.100.10"
       }
     }
   ]
@@ -125,7 +125,15 @@ IDE 扩展目前不支持插件；如需安装和使用，请使用 ChatGPT 桌�
 
 ## 参与贡献
 
-欢迎通过 Fork 和 Pull Request 改进 Skill、文档、模板和公开的工作流规则。贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，提交 PR 时使用仓库提供的检查清单。
+欢迎通过 Fork 和 Pull Request 改进 Skill、文档、模板和公开的工作流规则。贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，提交 PR 时使用仓库提供的检查清单。所有 PR 由维护者人工审查，不会自动批准或自动合并。
+
+## 开源维护
+
+- [更新记录](CHANGELOG.md)
+- [兼容性说明](docs/COMPATIBILITY.md)
+- [公开验证清单](docs/PUBLIC_VERIFICATION.md)
+- [发布流程](docs/RELEASE_PROCESS.md)
+- [安全问题报告](SECURITY.md)
 
 ## 许可证
 

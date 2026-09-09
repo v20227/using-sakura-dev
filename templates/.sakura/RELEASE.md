@@ -11,7 +11,9 @@ Codex maintains version accounting and release evidence here. Other records refe
 
 Default sequence: `0.100.00 -> 0.100.01 -> ... -> 0.100.99 -> 0.101.00`.
 
-Advance once per Git commit or completed bug-fix change. A fix and its recording commit share one increment. Uncommitted edits, autosaves, test reruns, and cache refreshes alone do not increment it. Include a version update in its triggering work commit; never create a self-triggering version-only commit. Normalize only machine metadata that requires strict semantic versioning.
+Advance once per Git commit or completed bug-fix change unless the project has an explicit release-oriented override. A fix and its recording commit share one increment. Uncommitted edits, autosaves, test reruns, and cache refreshes alone do not increment it. Include a version update in its triggering work commit; never create a self-triggering version-only commit. Normalize only machine metadata that requires strict semantic versioning.
+
+For the public Sakura Dev repository, use the release-oriented override: contributor commits inside a PR do not each change the version; the maintainer increments once per formal public release or completed bug-fix merge, with a matching changelog entry, Git Tag, and GitHub Release.
 
 ## Increment ledger
 
