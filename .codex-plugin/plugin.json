@@ -1,6 +1,6 @@
 {
   "name": "sakura-dev",
-  "version": "0.100.11+codex.20260909222955",
+  "version": "0.100.12+codex.20260910013333",
   "description": "Guide software projects from natural-language goals through implementation, verification, structural simplification, security review, and clean releases.",
   "author": {
     "name": "Sakura Dev"

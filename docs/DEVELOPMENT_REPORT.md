@@ -2,7 +2,7 @@
 
 ## 报告范围
 
-- 报告版本：`0.100.11`
+- 报告版本：`0.100.12`
 - 公开仓库：[v20227/using-sakura-dev](https://github.com/v20227/using-sakura-dev)
 - 发布形态：Codex 插件根目录
 
@@ -52,6 +52,11 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 ### 2.5 开源维护入口补齐
 
 当前公开仓库增加了更新记录、安全问题报告、兼容性说明、公开冒烟验证、可重复的公开发布脚本、可直接复制的 marketplace 示例、Issue 模板、行为准则和 CODEOWNERS。Pull Request 仍由 `@v20227` 人工审查，不设置自动批准或自动合并。
+
+### 2.6 Codex 兼容性说明澄清
+
+- README 和兼容性表明确说明插件支持 ChatGPT 桌面应用中的 Codex 与 Codex CLI。
+- 将不支持范围明确写为 Codex IDE 扩展，避免把 IDE 扩展限制误读为不支持 Codex。
 
 ## 3. 当前目录职责
 
