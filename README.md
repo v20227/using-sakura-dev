@@ -50,7 +50,7 @@
       "name": "dsh-codex-workflow",
       "source": {
         "source": "url",
-        "url": "https://github.com/v20227/dsh-codex-workflow.git",
+        "url": "https://github.com/<owner>/dsh-codex-workflow.git",
         "ref": "main"
       },
       "category": "Productivity"
