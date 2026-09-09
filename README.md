@@ -40,7 +40,26 @@
 
 ### 安装
 
-把本仓库作为 Codex 插件源加入你使用的插件市场，然后在 Codex 的 **Plugins Directory** 中安装 `dsh-codex-workflow`。安装或更新后新开一个对话，让新 Skill 生效。
+这是一个独立插件源，根目录包含 `.codex-plugin/plugin.json` 和 `skills/`。把它接入你使用的 Codex 插件市场后，在 Codex 的 **Plugins Directory** 中安装 `dsh-codex-workflow`。工作区从 GitHub 导入时，市场清单可以用 `source: "url"` 指向本仓库根目录：
+
+```json
+{
+  "name": "dsh-codex-workflow",
+  "plugins": [
+    {
+      "name": "dsh-codex-workflow",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/v20227/dsh-codex-workflow.git",
+        "ref": "main"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
+```
+
+安装或更新后新开一个对话，让新 Skill 生效。
 
 在 Codex CLI 中运行 `codex`，输入 `/plugins`，选择并安装 `dsh-codex-workflow`，然后新开会话。Codex 的插件入口和安装行为以[官方插件说明](https://learn.chatgpt.com/docs/plugins)为准。
 
