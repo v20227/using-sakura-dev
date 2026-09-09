@@ -1,24 +1,25 @@
 {
   "name": "dsh-codex-workflow",
   "version": "0.100.2",
-  "description": "A focused ten-skill Codex workflow for product confirmation, planning, implementation, verification, repair, review, delegation, research, and release.",
+  "description": "A ten-skill development workflow for AI software projects, distributed as a Codex plugin for product confirmation, planning, implementation, verification, repair, review, delegation, research, and release.",
   "author": {
-    "name": "DSH Codex Workflow"
+    "name": "DSH AI Software Workflow"
   },
   "license": "Apache-2.0",
   "keywords": [
-    "codex",
+    "ai software",
     "software development",
     "workflow",
+    "codex",
     "verification",
     "release"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "DSH Codex 工作流",
-    "shortDescription": "把软件想法推进到可验证的发布结果",
-    "longDescription": "从自然语言目标开始，完成产品确认、任务拆解、实现、验证、连续纠错、审查和发布。工作流记录保存在实际项目中，公共包只提供可复用的 Skill 和空白模板。",
-    "developerName": "DSH Codex Workflow",
+    "displayName": "DSH AI 软件工作流",
+    "shortDescription": "把任何 AI 软件项目推进到可验证发布",
+    "longDescription": "面向任何 AI 软件项目，从自然语言目标开始，完成产品确认、任务拆解、实现、验证、连续纠错、审查和发布。当前以 Codex 插件形式分发，工作流本身不限制项目使用的模型、框架或 AI 工具。",
+    "developerName": "DSH AI Software Workflow",
     "category": "Productivity",
     "capabilities": [
       "Interactive",
