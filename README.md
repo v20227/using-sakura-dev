@@ -1,17 +1,17 @@
-# dsh-codex工作流
+# DSH Codex 工作流
 
-面向任何 AI 软件项目的 10 个 Skill 开发工作流。它把自然语言目标推进成可确认、可执行、可验证、可发布的结果。
+面向 Codex 的 10 个 Skill 开发工作流。它把自然语言目标推进成可确认、可执行、可验证、可发布的结果。
 
-公开版本：`0.100.03`
+公开版本：`0.100.04`
 插件标识：`dsh-codex-workflow`
 GitHub 账号：[@v20227](https://github.com/v20227)
 开源仓库：[v20227/dsh-codex-workflow](https://github.com/v20227/dsh-codex-workflow)
 
 ## 适用范围
 
-这套工作流可以用于 AI 应用、AI Agent、模型工具、自动化流程、数据产品以及其他由 AI 协助开发和维护的软件项目。项目可以使用不同的模型、框架或 AI 编程工具；工作流关注的是产品结果、任务边界、代码事实、验证证据和发布质量。
+这套工作流是为 Codex 设计的，适用于 AI 应用、AI Agent、模型工具、自动化流程、数据产品以及其他由 Codex 协助开发和维护的软件项目。10 个 Skill 的说明、触发方式、任务边界和交付规则都以 Codex 的运行方式为基准。
 
-当前公开包以 Codex 插件形式分发，Codex 是这套工作流的执行载体。项目本身不需要绑定某个模型或某个 AI 编程工具。
+当前公开包以 Codex 插件形式分发，Codex 是这套工作流的默认运行环境。你当然也可以把它改造成其他 AI 软件使用的工作流，但需要根据目标软件的 Skill、规则文件、上下文机制和插件安装方式重新适配，不能直接把本仓库当成其他软件的原生插件安装。
 
 ## 功能
 
@@ -116,7 +116,7 @@ GitHub 账号：[@v20227](https://github.com/v20227)
 
 ### 安装
 
-这是一个独立插件源，根目录包含 `.codex-plugin/plugin.json` 和 `skills/`。把它接入你使用的 Codex 插件市场后，在 Codex 的 **Plugins Directory** 中安装 `dsh-codex-workflow`。工作区从 GitHub 导入时，市场清单可以用 `source: "url"` 指向本仓库根目录：
+这是一个独立的 Codex 插件源，根目录包含 `.codex-plugin/plugin.json` 和 `skills/`。把它接入 Codex 插件市场后，在 Codex 的 **Plugins Directory** 中安装 `dsh-codex-workflow`。工作区从 GitHub 导入时，市场清单可以用 `source: "url"` 指向本仓库根目录：
 
 ```json
 {
