@@ -1,6 +1,6 @@
 # Sakura Dev
 
-当前用户显示版本：`0.100.08`
+当前用户显示版本：`0.100.09`
 
 告诉 Codex 你想做什么软件或产品，或者哪里用起来不对。
 
@@ -122,6 +122,10 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它不替代 C
 ```
 
 IDE 扩展目前不支持插件；如需安装和使用，请使用 ChatGPT 桌面应用或 Codex CLI。
+
+## 参与贡献
+
+欢迎通过 Fork 和 Pull Request 改进 Skill、文档、模板和公开的工作流规则。贡献前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，提交 PR 时使用仓库提供的检查清单。
 
 ## 许可证
 

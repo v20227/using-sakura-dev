@@ -2,7 +2,7 @@
 
 ## 报告范围
 
-- 报告版本：`0.100.08`
+- 报告版本：`0.100.09`
 - 公开仓库：[v20227/using-sakura-dev](https://github.com/v20227/using-sakura-dev)
 - 发布形态：Codex 插件根目录
 
@@ -47,7 +47,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 
 ### 2.4 公开发布边界明确
 
-公开包保留插件 manifest、README、知识规则、12 个 Skill、空白项目记录模板和 Apache-2.0 许可证。`evals/`、`archive/` 和项目专属开发记录不进入公开发布树。
+公开包保留插件 manifest、README、知识规则、12 个 Skill、空白项目记录模板、贡献指南、PR 模板和 Apache-2.0 许可证。`evals/`、`archive/` 和项目专属开发记录不进入公开发布树。
 
 ## 3. 当前目录职责
 
@@ -59,6 +59,8 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 | `templates/.sakura/` | 可复制到软件项目中的空白记录模板 |
 | `README.md` | 面向使用者的简介、优势和安装说明 |
 | `docs/DEVELOPMENT_REPORT.md` | 当前公开版本的开发结果和验证报告 |
+| `CONTRIBUTING.md` | 贡献范围、分支流程和脱敏要求 |
+| `.github/PULL_REQUEST_TEMPLATE.md` | 提交 PR 时的检查清单 |
 | `LICENSE` | Apache License 2.0 |
 
 ## 4. 验证结果
@@ -67,7 +69,7 @@ Sakura Dev 是一套面向 Codex 的软件开发工作流插件。它把自然�
 
 - manifest 可解析为合法 JSON，插件标识为 `sakura-dev`。
 - 12 个 Skill 的目录名与 front matter 名称一致，Skill 描述存在。
-- 实际公开树包含许可证、manifest、README、知识文件、Skill 和空白模板。
+- 实际公开树包含许可证、manifest、README、知识文件、Skill、空白模板和贡献入口。
 - 实际公开树不包含 `evals/`、`archive/`、根目录 `.sakura/` 或 Git 元数据。
 - 对实际发布树执行了凭据标记、个人路径、邮箱和常见敏感配置扫描，未发现命中。
 - 从公开仓库重新克隆后再次检查版本、Skill 数量、README 章节和发布边界，结果一致。
