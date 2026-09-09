@@ -4,6 +4,8 @@
 
 公开版本：`0.100.01`
 插件标识：`dsh-codex-workflow`
+GitHub 账号：[@v20227](https://github.com/v20227)
+开源仓库：[v20227/dsh-codex-workflow](https://github.com/v20227/dsh-codex-workflow)
 
 ## 功能
 
@@ -50,7 +52,7 @@
       "name": "dsh-codex-workflow",
       "source": {
         "source": "url",
-        "url": "https://github.com/<owner>/dsh-codex-workflow.git",
+        "url": "https://github.com/v20227/dsh-codex-workflow.git",
         "ref": "main"
       },
       "category": "Productivity"
@@ -96,4 +98,4 @@ templates/.sakura/              空白项目记录模板
 
 ## 许可证
 
-[MIT License](LICENSE)
+[Apache License 2.0](LICENSE)
