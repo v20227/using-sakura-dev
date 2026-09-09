@@ -1,6 +1,6 @@
 {
   "name": "dsh-codex-workflow",
-  "version": "0.100.1",
+  "version": "0.100.2",
   "description": "A focused ten-skill Codex workflow for product confirmation, planning, implementation, verification, repair, review, delegation, research, and release.",
   "author": {
     "name": "DSH Codex Workflow"
