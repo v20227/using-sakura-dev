@@ -1,3 +1,14 @@
+node_modules/
 .DS_Store
 *.log
-/.sakura/
+.env
+.env.*
+dist/
+build/
+tmp/
+.sakura-local/
+evals/
+archive/
+
+__pycache__/
+*.pyc

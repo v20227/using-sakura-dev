@@ -1,25 +1,25 @@
 {
   "name": "sakura-dev",
-  "version": "0.100.12+codex.20260910013333",
-  "description": "Guide software projects from natural-language goals through implementation, verification, structural simplification, security review, and clean releases.",
+  "version": "4.0.0+local.20261229",
+  "description": "Recover real project state, finish authorized work in dependency order, and verify behavior against the exact inputs before handoff.",
   "author": {
     "name": "Sakura Dev"
   },
   "license": "Apache-2.0",
   "keywords": [
     "software development",
-    "project workflow",
-    "delegation",
+    "ai workflow",
+    "sakura-dev",
     "verification",
-    "code simplification",
-    "security review",
+    "git workflow",
+    "progressive disclosure",
     "release"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Sakura Dev",
-    "shortDescription": "Turn software ideas into usable releases",
-    "longDescription": "Turn a natural-language product goal into a maintained working PRD, acceptance criteria, development plan, implementation, verification, and release. Users can inspect, edit, or maintain the PRD, requirements, acceptance criteria, and plan; Codex operates the development workflow by default, while users normally only need to confirm product effects, requirement tradeoffs, and required authorization.",
+    "shortDescription": "七阶段开发，支持跨会话接手、真实路径验证、反例审查和证据复核",
+    "longDescription": "小修复直接复现并验证。复杂任务按依赖持续推进，记录验证对应的代码版本，相关改动后重开验收。打包、安装、发布分别确认结果。",
     "developerName": "Sakura Dev",
     "category": "Productivity",
     "capabilities": [
@@ -28,9 +28,9 @@
       "Write"
     ],
     "defaultPrompt": [
-      "\u5e2e\u6211\u628a\u8fd9\u4e2a\u8f6f\u4ef6\u60f3\u6cd5\u6574\u7406\u6e05\u695a\u5e76\u505a\u6210\u4e00\u4e2a\u53ef\u4ee5\u4f7f\u7528\u7684\u7248\u672c",
-      "\u68c0\u67e5\u8fd9\u4e2a\u9879\u76ee\u73b0\u5728\u5361\u5728\u54ea\u91cc\uff0c\u7136\u540e\u7ee7\u7eed\u5b8c\u6210\u6700\u6709\u4ef7\u503c\u7684\u529f\u80fd",
-      "\u63a5\u624b\u8fd9\u4e2a\u5f00\u53d1\u4efb\u52a1\uff0c\u907f\u514d\u91cd\u590d\u4fee\u590d\uff0c\u5e76\u5728\u8fbe\u5230\u53ef\u7528\u7ed3\u679c\u65f6\u505c\u6b62"
+      "继续这个项目，核对上次进度和代码差异，完成已确认的剩余任务。",
+      "先只读检查当前版本，找出哪些行为还没有验收证据。",
+      "这个问题已经修过两次，先查失败历史，用新的证据定位原因。"
     ]
   }
 }
